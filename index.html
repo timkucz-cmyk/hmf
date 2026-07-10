@@ -222,6 +222,17 @@
       border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: .9rem; cursor: pointer;
     }
     .btn-modal-cancel:hover { border-color: #94a3b8; }
+    .modal-copy-row {
+      display: flex; align-items: center; gap: 12px;
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid #f1f5f9;
+    }
+    .btn-modal-copy {
+      flex-shrink: 0; padding: 8px 14px; background: #f8fafc; color: #475569;
+      border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: .85rem; cursor: pointer; white-space: nowrap;
+    }
+    .btn-modal-copy:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .modal-copy-hint { font-size: .78rem; color: #94a3b8; line-height: 1.4; }
+    .modal-copy-hint strong { color: #64748b; }
 
     /* ── Toast ── */
     .toast {
@@ -394,7 +405,11 @@
     </div>
     <div class="modal-buttons">
       <button class="btn-modal-cancel" onclick="closeReportModal()">Abbrechen</button>
-      <button class="btn-modal-submit" onclick="submitReport()">Abschicken</button>
+      <button class="btn-modal-submit" onclick="submitReport()">✉ Abschicken</button>
+    </div>
+    <div class="modal-copy-row">
+      <button class="btn-modal-copy" onclick="copyReportText()">⎘ Text kopieren</button>
+      <span class="modal-copy-hint">Button „Abschicken" funktioniert nicht (kein Mailaccount auf Gerät verknüpft)? Text kopieren und an<br><strong>tim.eichhorn@lmg-uetersen.de</strong> senden (z.&nbsp;B. über IServ).</span>
     </div>
   </div>
 </div>
@@ -9444,6 +9459,27 @@ function submitReport() {
   mailLink.click();
 
   showToast('✓ Mail-App wird geöffnet …');
+}
+
+function copyReportText() {
+  const q    = currentQ[idx];
+  const type = document.getElementById('report-type').value;
+  const msg  = document.getElementById('report-msg').value.trim();
+  const TYPE_LABELS = {
+    antwort:'Falsche Antwort', frage:'Fehler in Frage',
+    abbildung:'Abbildung fehlerhaft', sonstiges:'Sonstiges'
+  };
+  const text =
+    'Fehler in ' + (q.id || 'Aufgabe') + '\n' +
+    'Typ: ' + (TYPE_LABELS[type] || type) + '\n' +
+    (msg ? 'Beschreibung: ' + msg + '\n' : '') +
+    'Frage: ' + (q.question || '').replace(/\$[^$]*\$/g, '[Formel]').substring(0, 200) + '\n' +
+    'Kompetenz: ' + (q.competency || '') + ' (Kl. ' + (q.competency_class || '') + ')';
+  navigator.clipboard.writeText(text).then(() => {
+    showToast('✓ Text kopiert – bitte per IServ an tim.eichhorn@lmg-uetersen.de senden');
+  }).catch(() => {
+    showToast('Kopieren fehlgeschlagen – bitte manuell kopieren', 4000);
+  });
 }
 
 function showToast(msg, duration = 3000) {

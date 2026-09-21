@@ -1,0 +1,812 @@
+[
+  {
+    "competency": "Produktregel: Potenzen mit gleicher Basis multiplizieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache: $2^3 \\cdot 2^4$",
+    "figure": null,
+    "options": {
+      "A": "$2^7$",
+      "B": "$2^{12}$",
+      "C": "$4^7$",
+      "D": "$4^{12}$"
+    },
+    "answer": "A",
+    "distractor": "B: Bei gleicher Basis werden die Exponenten addiert, nicht multipliziert. C: Die Basis bleibt $2$, sie wird nicht verdoppelt. D: Hier sind beide Fehler kombiniert.",
+    "id": "pot_l_01"
+  },
+  {
+    "competency": "Quotientenregel: Potenzen mit gleicher Basis dividieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache: $\\dfrac{5^8}{5^3}$",
+    "figure": null,
+    "options": {
+      "A": "$5^{11}$",
+      "B": "$5^{24}$",
+      "C": "$5^5$",
+      "D": "$1^5$"
+    },
+    "answer": "C",
+    "distractor": "A: Beim Dividieren werden die Exponenten subtrahiert, nicht addiert. B: Die Exponenten werden nicht multipliziert. D: Die Basis wird nicht durch sich selbst geteilt, sie bleibt erhalten.",
+    "id": "pot_l_02"
+  },
+  {
+    "competency": "Potenzregel: Potenz einer Potenz",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache: $\\left(3^2\\right)^4$",
+    "figure": null,
+    "options": {
+      "A": "$3^6$",
+      "B": "$3^8$",
+      "C": "$3^{16}$",
+      "D": "$6^8$"
+    },
+    "answer": "B",
+    "distractor": "A: Bei einer Potenz einer Potenz werden die Exponenten multipliziert, nicht addiert. C: $3^{16}$ entsteht aus $3^{(2^4)}$ – die Klammer steht hier aber um $3^2$. D: Die Basis $3$ darf nicht mit dem Exponenten verrechnet werden.",
+    "id": "pot_l_03"
+  },
+  {
+    "competency": "Nullexponent",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Welchen Wert hat $7^0$?",
+    "figure": null,
+    "options": {
+      "A": "$0$",
+      "B": "$7$",
+      "C": "$70$",
+      "D": "$1$"
+    },
+    "answer": "D",
+    "distractor": "A: Der Exponent $0$ macht die Potenz nicht zu null; aus $\\frac{7^3}{7^3} = 7^0$ folgt der Wert $1$. B: Das wäre $7^1$. C: Der Exponent wird nicht als Ziffer angehängt.",
+    "id": "pot_l_04"
+  },
+  {
+    "competency": "Negative Exponenten als Kehrwert deuten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Schreibe $4^{-2}$ ohne negativen Exponenten.",
+    "figure": null,
+    "options": {
+      "A": "$\\dfrac{1}{16}$",
+      "B": "$-16$",
+      "C": "$\\dfrac{1}{8}$",
+      "D": "$-\\dfrac{1}{16}$"
+    },
+    "answer": "A",
+    "distractor": "B: Ein negativer Exponent bedeutet Kehrwert, nicht negatives Vorzeichen. C: Im Nenner steht $4^2 = 16$, nicht $4 \\cdot 2 = 8$. D: Das Vorzeichen bleibt positiv, gebildet wird nur der Kehrwert.",
+    "id": "pot_l_05"
+  },
+  {
+    "competency": "Negative Exponenten als Kehrwert deuten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Welcher Term ist gleichwertig zu $\\dfrac{1}{3^5}$?",
+    "figure": null,
+    "options": {
+      "A": "$-3^5$",
+      "B": "$5^{-3}$",
+      "C": "$3^{-5}$",
+      "D": "$(-3)^5$"
+    },
+    "answer": "C",
+    "distractor": "A: Der Kehrwert wird durch einen negativen Exponenten dargestellt, nicht durch ein Minuszeichen. B: Basis und Exponent sind vertauscht. D: Eine negative Basis ändert das Vorzeichen des Ergebnisses, bildet aber keinen Kehrwert.",
+    "id": "pot_l_06"
+  },
+  {
+    "competency": "Potenz eines Produkts",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Welcher Term ist gleichwertig zu $(2 \\cdot 5)^3$?",
+    "figure": null,
+    "options": {
+      "A": "$2 \\cdot 5^3$",
+      "B": "$2^3 \\cdot 5^3$",
+      "C": "$2^3 + 5^3$",
+      "D": "$2^3 \\cdot 5$"
+    },
+    "answer": "B",
+    "distractor": "A: Der Exponent gilt für beide Faktoren, nicht nur für den zweiten. C: Aus einem Produkt wird durch Potenzieren keine Summe. D: Der Exponent gilt für beide Faktoren, nicht nur für den ersten.",
+    "id": "pot_l_07"
+  },
+  {
+    "competency": "Potenz eines Quotienten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Berechne: $\\left(\\dfrac{3}{4}\\right)^2$",
+    "figure": null,
+    "options": {
+      "A": "$\\dfrac{3}{16}$",
+      "B": "$\\dfrac{9}{4}$",
+      "C": "$\\dfrac{6}{8}$",
+      "D": "$\\dfrac{9}{16}$"
+    },
+    "answer": "D",
+    "distractor": "A: Auch der Zähler wird quadriert: $3^2 = 9$. B: Auch der Nenner wird quadriert: $4^2 = 16$. C: Quadrieren ist nicht dasselbe wie Verdoppeln.",
+    "id": "pot_l_08"
+  },
+  {
+    "competency": "Potenzterme mit Variablen vereinfachen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache: $x^5 \\cdot x^2$",
+    "figure": null,
+    "options": {
+      "A": "$x^7$",
+      "B": "$x^{10}$",
+      "C": "$x^3$",
+      "D": "$2x^7$"
+    },
+    "answer": "A",
+    "distractor": "B: Die Exponenten werden addiert, nicht multipliziert. C: Subtrahiert wird nur beim Dividieren. D: Es entsteht kein zusätzlicher Faktor $2$ – $x^5 \\cdot x^2$ ist ein Produkt, keine Summe.",
+    "id": "pot_l_09"
+  },
+  {
+    "competency": "Quotientenregel und Nullexponent",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache für $a \\neq 0$: $\\dfrac{a^6}{a^6}$",
+    "figure": null,
+    "options": {
+      "A": "$0$",
+      "B": "$a$",
+      "C": "$1$",
+      "D": "$a^{12}$"
+    },
+    "answer": "C",
+    "distractor": "A: Ein Term geteilt durch sich selbst ergibt $1$, nicht $0$. B: Es bleibt $a^{6-6} = a^0 = 1$. D: Beim Dividieren werden die Exponenten subtrahiert, nicht addiert.",
+    "id": "pot_l_10"
+  },
+  {
+    "competency": "Vorzeichen bei negativer Basis",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Berechne: $(-2)^4$",
+    "figure": null,
+    "options": {
+      "A": "$-16$",
+      "B": "$16$",
+      "C": "$8$",
+      "D": "$-8$"
+    },
+    "answer": "B",
+    "distractor": "A: Bei geradem Exponenten ist das Ergebnis positiv, weil sich die Minuszeichen paarweise aufheben. C: $(-2)^4$ bedeutet viermal den Faktor $-2$, nicht $2 \\cdot 4$. D: Hier sind beide Fehler kombiniert.",
+    "id": "pot_l_11"
+  },
+  {
+    "competency": "Zehnerpotenzen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache: $10^4 \\cdot 10^3$",
+    "figure": null,
+    "options": {
+      "A": "$10^{12}$",
+      "B": "$100^7$",
+      "C": "$10^{1}$",
+      "D": "$10^7$"
+    },
+    "answer": "D",
+    "distractor": "A: Die Exponenten werden addiert, nicht multipliziert. B: Die Basis $10$ bleibt erhalten. C: Subtrahiert wird nur beim Dividieren.",
+    "id": "pot_l_12"
+  },
+  {
+    "competency": "Potenzregel: Potenz einer Potenz",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache: $\\left(y^3\\right)^2$",
+    "figure": null,
+    "options": {
+      "A": "$y^6$",
+      "B": "$y^5$",
+      "C": "$y^9$",
+      "D": "$2y^3$"
+    },
+    "answer": "A",
+    "distractor": "B: Bei einer Potenz einer Potenz werden die Exponenten multipliziert, nicht addiert. C: Das wäre $\\left(y^3\\right)^3$. D: Der äußere Exponent wird nicht zum Vorfaktor.",
+    "id": "pot_l_13"
+  },
+  {
+    "competency": "Wurzeln als Potenzen mit rationalem Exponenten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Schreibe $\\sqrt{a}$ (mit $a \\geq 0$) als Potenz.",
+    "figure": null,
+    "options": {
+      "A": "$a^2$",
+      "B": "$a^{-\\frac{1}{2}}$",
+      "C": "$a^{\\frac{1}{2}}$",
+      "D": "$\\dfrac{1}{2}a$"
+    },
+    "answer": "C",
+    "distractor": "A: $a^2$ ist das Quadrat – die Umkehrung des Wurzelziehens. B: Der negative Exponent würde zusätzlich den Kehrwert bedeuten: $\\frac{1}{\\sqrt{a}}$. D: Die Wurzel halbiert nicht den Wert, sondern den Exponenten.",
+    "id": "pot_l_14"
+  },
+  {
+    "competency": "Quotientenregel: Potenzen mit gleicher Basis dividieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "I",
+    "difficulty": "leicht",
+    "question": "Vereinfache für $x \\neq 0$: $\\dfrac{x^7}{x^3}$",
+    "figure": null,
+    "options": {
+      "A": "$x^{10}$",
+      "B": "$x^4$",
+      "C": "$x^{21}$",
+      "D": "$x^{\\frac{7}{3}}$"
+    },
+    "answer": "B",
+    "distractor": "A: Addiert wird nur beim Multiplizieren. C: Die Exponenten werden nicht multipliziert. D: Die Exponenten werden subtrahiert, nicht dividiert.",
+    "id": "pot_l_15"
+  },
+  {
+    "competency": "Potenzterme mit Vorfaktoren multiplizieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache: $3x^2 \\cdot 4x^5$",
+    "figure": null,
+    "options": {
+      "A": "$12x^{10}$",
+      "B": "$7x^7$",
+      "C": "$12x^{3}$",
+      "D": "$12x^7$"
+    },
+    "answer": "D",
+    "distractor": "A: Die Vorfaktoren werden multipliziert, die Exponenten aber addiert. B: Die Vorfaktoren $3$ und $4$ werden multipliziert, nicht addiert. C: Subtrahiert wird nur beim Dividieren.",
+    "id": "pot_m_01"
+  },
+  {
+    "competency": "Potenz eines Produkts mit Vorfaktor",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache: $\\left(2a^3\\right)^4$",
+    "figure": null,
+    "options": {
+      "A": "$16a^{12}$",
+      "B": "$2a^{12}$",
+      "C": "$8a^{12}$",
+      "D": "$16a^{7}$"
+    },
+    "answer": "A",
+    "distractor": "B: Auch der Vorfaktor wird potenziert: $2^4 = 16$. C: $2^4 = 16$, nicht $8$. D: Die Exponenten werden multipliziert ($3 \\cdot 4 = 12$), nicht addiert.",
+    "id": "pot_m_02"
+  },
+  {
+    "competency": "Potenzterme mit Vorfaktoren dividieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache für $x \\neq 0$: $\\dfrac{12x^8}{3x^5}$",
+    "figure": null,
+    "options": {
+      "A": "$4x^{13}$",
+      "B": "$9x^3$",
+      "C": "$4x^3$",
+      "D": "$4x^{\\frac{8}{5}}$"
+    },
+    "answer": "C",
+    "distractor": "A: Beim Dividieren werden die Exponenten subtrahiert, nicht addiert. B: Die Vorfaktoren werden dividiert ($12 : 3 = 4$), nicht subtrahiert. D: Die Exponenten werden subtrahiert, nicht dividiert.",
+    "id": "pot_m_03"
+  },
+  {
+    "competency": "Produktregel mit negativem Exponenten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Berechne: $2^{-3} \\cdot 2^{5}$",
+    "figure": null,
+    "options": {
+      "A": "$256$",
+      "B": "$4$",
+      "C": "$\\dfrac{1}{256}$",
+      "D": "$\\dfrac{1}{4}$"
+    },
+    "answer": "B",
+    "distractor": "A: Das Vorzeichen des Exponenten $-3$ wurde übersehen; richtig ist $-3 + 5 = 2$. C: Die Exponenten werden addiert, nicht subtrahiert. D: $2^2 = 4$; ein Kehrwert entsteht hier nicht, da der Gesamtexponent positiv ist.",
+    "id": "pot_m_04"
+  },
+  {
+    "competency": "Potenz eines Quotienten mit Variablen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache für $y \\neq 0$: $\\left(\\dfrac{x^3}{y^2}\\right)^3$",
+    "figure": null,
+    "options": {
+      "A": "$\\dfrac{x^6}{y^5}$",
+      "B": "$\\dfrac{x^9}{y^2}$",
+      "C": "$\\dfrac{x^{27}}{y^{8}}$",
+      "D": "$\\dfrac{x^9}{y^6}$"
+    },
+    "answer": "D",
+    "distractor": "A: Die Exponenten werden mit $3$ multipliziert, nicht addiert. B: Der Exponent gilt auch für den Nenner. C: Die Exponenten werden multipliziert ($3 \\cdot 3 = 9$), nicht potenziert.",
+    "id": "pot_m_05"
+  },
+  {
+    "competency": "Quotientenregel mit negativen Exponenten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache für $a \\neq 0$: $\\dfrac{a^{-2}}{a^{-5}}$",
+    "figure": null,
+    "options": {
+      "A": "$a^3$",
+      "B": "$a^{-7}$",
+      "C": "$a^{-3}$",
+      "D": "$a^{7}$"
+    },
+    "answer": "A",
+    "distractor": "B: Beim Dividieren wird subtrahiert: $-2 - (-5) = 3$. C: Beim Subtrahieren einer negativen Zahl entsteht ein Plus. D: Die Exponenten werden subtrahiert, nicht addiert.",
+    "id": "pot_m_06"
+  },
+  {
+    "competency": "Wurzeln als Potenzen mit rationalem Exponenten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Schreibe $\\sqrt[3]{x^2}$ (mit $x \\geq 0$) als Potenz.",
+    "figure": null,
+    "options": {
+      "A": "$x^{\\frac{3}{2}}$",
+      "B": "$x^{6}$",
+      "C": "$x^{\\frac{2}{3}}$",
+      "D": "$x^{-\\frac{2}{3}}$"
+    },
+    "answer": "C",
+    "distractor": "A: Zähler und Nenner sind vertauscht – der Wurzelexponent steht im Nenner. B: Die Exponenten werden nicht multipliziert. D: Ein negativer Exponent würde zusätzlich den Kehrwert bedeuten.",
+    "id": "pot_m_07"
+  },
+  {
+    "competency": "Wissenschaftliche Schreibweise",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Berechne: $\\left(3 \\cdot 10^5\\right) \\cdot \\left(2 \\cdot 10^{-2}\\right)$",
+    "figure": null,
+    "options": {
+      "A": "$6 \\cdot 10^{-10}$",
+      "B": "$6 \\cdot 10^{3}$",
+      "C": "$5 \\cdot 10^{3}$",
+      "D": "$6 \\cdot 10^{7}$"
+    },
+    "answer": "B",
+    "distractor": "A: Die Exponenten der Zehnerpotenzen werden addiert, nicht multipliziert. C: Die Vorfaktoren $3$ und $2$ werden multipliziert, nicht addiert. D: $5 + (-2) = 3$; das Minuszeichen wurde übersehen.",
+    "id": "pot_m_08"
+  },
+  {
+    "competency": "Negative Exponenten bei Brüchen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Berechne: $\\left(\\dfrac{2}{3}\\right)^{-2}$",
+    "figure": null,
+    "options": {
+      "A": "$-\\dfrac{4}{9}$",
+      "B": "$\\dfrac{4}{9}$",
+      "C": "$-\\dfrac{9}{4}$",
+      "D": "$\\dfrac{9}{4}$"
+    },
+    "answer": "D",
+    "distractor": "A: Ein negativer Exponent bedeutet Kehrwert, nicht negatives Vorzeichen. B: Der Kehrwert wurde vergessen: $\\left(\\frac{3}{2}\\right)^2$. C: Das Vorzeichen bleibt positiv, da der Exponent gerade ist.",
+    "id": "pot_m_09"
+  },
+  {
+    "competency": "Mehrere Potenzgesetze kombinieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache für $x \\neq 0$: $\\dfrac{\\left(x^2\\right)^3}{x^4}$",
+    "figure": null,
+    "options": {
+      "A": "$x^2$",
+      "B": "$x^{5}$",
+      "C": "$x^{12}$",
+      "D": "$x^{\\frac{3}{2}}$"
+    },
+    "answer": "A",
+    "distractor": "B: Im Zähler steht $x^6$ (multiplizieren), im Nenner wird subtrahiert: $6 - 4 = 2$. C: Der Nenner wird nicht multipliziert, sondern subtrahiert. D: Die Exponenten werden subtrahiert, nicht dividiert.",
+    "id": "pot_m_10"
+  },
+  {
+    "competency": "Potenz eines Produkts mit mehreren Variablen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache: $\\left(2x^2y\\right)^3$",
+    "figure": null,
+    "options": {
+      "A": "$6x^6y^3$",
+      "B": "$8x^5y^3$",
+      "C": "$8x^6y^3$",
+      "D": "$2x^6y^3$"
+    },
+    "answer": "C",
+    "distractor": "A: Der Vorfaktor wird potenziert: $2^3 = 8$, nicht $2 \\cdot 3 = 6$. B: Die Exponenten werden multipliziert ($2 \\cdot 3 = 6$), nicht addiert. D: Auch der Vorfaktor $2$ steht in der Klammer und wird potenziert.",
+    "id": "pot_m_11"
+  },
+  {
+    "competency": "Potenzen mit rationalem Exponenten berechnen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Berechne: $16^{\\frac{1}{2}}$",
+    "figure": null,
+    "options": {
+      "A": "$8$",
+      "B": "$4$",
+      "C": "$32$",
+      "D": "$256$"
+    },
+    "answer": "B",
+    "distractor": "A: Der Exponent $\\frac{1}{2}$ bedeutet Quadratwurzel, nicht Halbieren. C: Multiplizieren mit $2$ ist nicht gemeint. D: $256$ wäre $16^2$ – der Exponent ist aber $\\frac{1}{2}$.",
+    "id": "pot_m_12"
+  },
+  {
+    "competency": "Produktregel bei negativer Basis",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Berechne: $(-2)^3 \\cdot (-2)^2$",
+    "figure": null,
+    "options": {
+      "A": "$32$",
+      "B": "$-64$",
+      "C": "$64$",
+      "D": "$-32$"
+    },
+    "answer": "D",
+    "distractor": "A: $(-2)^5$ ist negativ, weil der Exponent ungerade ist. B: Die Exponenten werden addiert ($3 + 2 = 5$), nicht multipliziert. C: Hier sind beide Fehler kombiniert.",
+    "id": "pot_m_13"
+  },
+  {
+    "competency": "Potenzgleichungen durch Basisvergleich lösen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Für welchen Exponenten $n$ gilt $2^n = 32$?",
+    "figure": null,
+    "options": {
+      "A": "$n = 5$",
+      "B": "$n = 4$",
+      "C": "$n = 6$",
+      "D": "$n = 16$"
+    },
+    "answer": "A",
+    "distractor": "B: $2^4 = 16$. C: $2^6 = 64$. D: $n$ ist der Exponent, nicht die Hälfte von $32$.",
+    "id": "pot_m_14"
+  },
+  {
+    "competency": "Potenzen mit gleichem Exponenten dividieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "II",
+    "difficulty": "mittel",
+    "question": "Vereinfache: $\\dfrac{6^5}{2^5}$",
+    "figure": null,
+    "options": {
+      "A": "$4^5$",
+      "B": "$3^{10}$",
+      "C": "$3^5$",
+      "D": "$6^3$"
+    },
+    "answer": "C",
+    "distractor": "A: Bei gleichem Exponenten werden die Basen dividiert ($6 : 2 = 3$), nicht subtrahiert. B: Der Exponent $5$ bleibt erhalten. D: Die Basis $2$ gehört zum Nenner, sie wird nicht zum Exponenten.",
+    "id": "pot_m_15"
+  },
+  {
+    "competency": "Mehrstufige Potenzterme vereinfachen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $a \\neq 0$, $b \\neq 0$: $\\dfrac{\\left(3a^2b\\right)^3 \\cdot a}{9a^4b^2}$",
+    "figure": null,
+    "options": {
+      "A": "$a^3b$",
+      "B": "$3a^3b$",
+      "C": "$3a^4b$",
+      "D": "$3a^3b^3$"
+    },
+    "answer": "B",
+    "distractor": "A: Im Zähler steht $3^3 = 27$, also $27 : 9 = 3$ als Vorfaktor. C: Für $a$ gilt $6 + 1 - 4 = 3$. D: Für $b$ gilt $3 - 2 = 1$, der Nenner wurde übersehen.",
+    "id": "pot_s_01"
+  },
+  {
+    "competency": "Wurzeln aus Potenztermen ziehen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $x \\geq 0$: $\\sqrt[4]{16x^8}$",
+    "figure": null,
+    "options": {
+      "A": "$4x^2$",
+      "B": "$2x^4$",
+      "C": "$8x^2$",
+      "D": "$2x^2$"
+    },
+    "answer": "D",
+    "distractor": "A: $\\sqrt[4]{16} = 2$, denn $2^4 = 16$; $4$ wäre die Quadratwurzel. B: Der Exponent wird durch $4$ geteilt: $8 : 4 = 2$. C: $8$ ist weder die vierte Wurzel aus $16$ noch die Hälfte davon.",
+    "id": "pot_s_02"
+  },
+  {
+    "competency": "Potenzen mit rationalem Exponenten berechnen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Berechne: $8^{\\frac{2}{3}}$",
+    "figure": null,
+    "options": {
+      "A": "$4$",
+      "B": "$16$",
+      "C": "$6$",
+      "D": "$64$"
+    },
+    "answer": "A",
+    "distractor": "B: $8^{\\frac{2}{3}} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4$; $16$ entsteht aus $8 \\cdot 2$. C: Der Exponent bedeutet nicht Multiplikation mit $\\frac{2}{3} \\cdot 9$. D: $64$ wäre $8^2$ – die dritte Wurzel fehlt.",
+    "id": "pot_s_03"
+  },
+  {
+    "competency": "Mehrstufige Terme mit negativen Exponenten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $a \\neq 0$, $b \\neq 0$: $\\left(\\dfrac{a^{-2}b^3}{a^4b^{-1}}\\right)^{-1}$",
+    "figure": null,
+    "options": {
+      "A": "$\\dfrac{b^4}{a^6}$",
+      "B": "$\\dfrac{a^6}{b^2}$",
+      "C": "$\\dfrac{a^6}{b^4}$",
+      "D": "$a^{-6}b^{4}$"
+    },
+    "answer": "C",
+    "distractor": "A: In der Klammer steht $a^{-6}b^4$; der Exponent $-1$ kehrt beide Vorzeichen um. B: Für $b$ gilt $3 - (-1) = 4$, danach $-4$. D: Das ist der Klammerinhalt vor dem Potenzieren mit $-1$.",
+    "id": "pot_s_04"
+  },
+  {
+    "competency": "Wissenschaftliche Schreibweise im Sachkontext",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Licht legt in einer Sekunde etwa $3 \\cdot 10^8$ m zurück. Welche Strecke legt es in $1{,}5 \\cdot 10^{-5}$ s zurück?",
+    "figure": null,
+    "options": {
+      "A": "$4{,}5 \\cdot 10^{13}$ m",
+      "B": "$4{,}5 \\cdot 10^{3}$ m",
+      "C": "$4{,}5 \\cdot 10^{-40}$ m",
+      "D": "$1{,}5 \\cdot 10^{3}$ m"
+    },
+    "answer": "B",
+    "distractor": "A: Das Minuszeichen im Exponenten wurde übersehen: $8 + (-5) = 3$. C: Die Exponenten werden addiert, nicht multipliziert. D: Auch die Vorfaktoren werden multipliziert: $3 \\cdot 1{,}5 = 4{,}5$.",
+    "id": "pot_s_05"
+  },
+  {
+    "competency": "Potenzgleichungen durch Basisvergleich lösen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Löse die Gleichung: $3^{x+1} = 81$",
+    "figure": null,
+    "options": {
+      "A": "$x = 4$",
+      "B": "$x = 27$",
+      "C": "$x = 2$",
+      "D": "$x = 3$"
+    },
+    "answer": "D",
+    "distractor": "A: $81 = 3^4$, also $x + 1 = 4$ und damit $x = 3$. B: $x$ ist der Exponent, nicht $81 : 3$. C: $3^{2+1} = 27$, nicht $81$.",
+    "id": "pot_s_06"
+  },
+  {
+    "competency": "Rationale und negative Exponenten kombinieren",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $x > 0$: $\\left(x^{\\frac{1}{2}}\\right)^{6} \\cdot x^{-2}$",
+    "figure": null,
+    "options": {
+      "A": "$x$",
+      "B": "$x^5$",
+      "C": "$x^{-1}$",
+      "D": "$x^{4}$"
+    },
+    "answer": "A",
+    "distractor": "B: Der negative Exponent bedeutet Subtraktion: $3 - 2 = 1$. C: In der Klammer entsteht $x^3$, nicht $x^1$. D: $\\frac{1}{2} \\cdot 6 = 3$, nicht $6$.",
+    "id": "pot_s_07"
+  },
+  {
+    "competency": "Gleichwertige Potenzterme erkennen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Welcher Term ist für $a \\neq 0$ <strong>nicht</strong> gleichwertig zu $\\dfrac{1}{a^3}$?",
+    "figure": null,
+    "options": {
+      "A": "$a^{-3}$",
+      "B": "$\\left(\\dfrac{1}{a}\\right)^3$",
+      "C": "$-a^3$",
+      "D": "$\\left(a^3\\right)^{-1}$"
+    },
+    "answer": "C",
+    "distractor": "A: $a^{-3}$ ist genau die Kurzschreibweise für $\\frac{1}{a^3}$. B: Der Exponent gilt für Zähler und Nenner: $\\frac{1^3}{a^3}$. D: Der Exponent $-1$ bildet den Kehrwert von $a^3$.",
+    "id": "pot_s_08"
+  },
+  {
+    "competency": "Wurzelterme über rationale Exponenten zusammenfassen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $x > 0$: $\\dfrac{\\sqrt{x^3} \\cdot \\sqrt[3]{x}}{x}$",
+    "figure": null,
+    "options": {
+      "A": "$x^{\\frac{11}{6}}$",
+      "B": "$x^{\\frac{5}{6}}$",
+      "C": "$x^{\\frac{1}{2}}$",
+      "D": "$x^{\\frac{7}{6}}$"
+    },
+    "answer": "B",
+    "distractor": "A: Das ist $\\frac{3}{2} + \\frac{1}{3}$ – die Division durch $x$ fehlt. C: $\\sqrt{x^3} = x^{\\frac{3}{2}}$, nicht $x^{\\frac{1}{2}}$. D: Beim Teilen durch $x$ wird $1$ subtrahiert, nicht $\\frac{1}{2}$.",
+    "id": "pot_s_09"
+  },
+  {
+    "competency": "Potenzen auf gemeinsame Basis bringen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Welche Potenz hat denselben Wert wie $4^{20}$?",
+    "figure": null,
+    "options": {
+      "A": "$2^{20}$",
+      "B": "$8^{20}$",
+      "C": "$2^{24}$",
+      "D": "$2^{40}$"
+    },
+    "answer": "D",
+    "distractor": "A: $4 = 2^2$, also $4^{20} = \\left(2^2\\right)^{20} = 2^{40}$. B: $8^{20} = 2^{60}$ ist deutlich größer. C: Die Exponenten werden multipliziert ($2 \\cdot 20$), nicht addiert.",
+    "id": "pot_s_10"
+  },
+  {
+    "competency": "Potenzgesetze mit allgemeinem Exponenten anwenden",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für eine natürliche Zahl $n$: $\\dfrac{5^{n+2}}{5^{n}}$",
+    "figure": null,
+    "options": {
+      "A": "$25$",
+      "B": "$5^{2n}$",
+      "C": "$5^{n}$",
+      "D": "$10$"
+    },
+    "answer": "A",
+    "distractor": "B: Beim Dividieren werden die Exponenten subtrahiert: $(n+2) - n = 2$. C: Das $n$ hebt sich vollständig auf. D: $5^2 = 25$, nicht $5 \\cdot 2$.",
+    "id": "pot_s_11"
+  },
+  {
+    "competency": "Summen von Potenzen richtig behandeln",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache: $2^5 + 2^5$",
+    "figure": null,
+    "options": {
+      "A": "$2^{10}$",
+      "B": "$4^5$",
+      "C": "$2^6$",
+      "D": "$2^{25}$"
+    },
+    "answer": "C",
+    "distractor": "A: Beim Addieren gilt die Produktregel nicht; $2 \\cdot 2^5 = 2^6 = 64$. B: $4^5 = 1024$, die Basis verdoppelt sich nicht. D: Die Exponenten werden weder addiert noch aneinandergehängt.",
+    "id": "pot_s_12"
+  },
+  {
+    "competency": "Mehrstufige Terme mit negativen Exponenten",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $x \\neq 0$, $y \\neq 0$: $\\left(\\dfrac{x^3y^{-2}}{x^{-1}y}\\right)^2$",
+    "figure": null,
+    "options": {
+      "A": "$\\dfrac{x^4}{y^3}$",
+      "B": "$\\dfrac{x^8}{y^6}$",
+      "C": "$x^8y^6$",
+      "D": "$\\dfrac{x^{6}}{y^{6}}$"
+    },
+    "answer": "B",
+    "distractor": "A: Das ist der Klammerinhalt – das Quadrieren fehlt. C: Der Exponent von $y$ bleibt negativ, $y^{-6} = \\frac{1}{y^6}$. D: Für $x$ gilt $3 - (-1) = 4$, danach $4 \\cdot 2 = 8$.",
+    "id": "pot_s_13"
+  },
+  {
+    "competency": "Zweierpotenzen im Sachkontext",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "In der Informatik gilt: $1$ KiB $= 2^{10}$ Byte. Wie vielen KiB entsprechen $2^{30}$ Byte?",
+    "figure": null,
+    "options": {
+      "A": "$2^{3}$ KiB",
+      "B": "$2^{300}$ KiB",
+      "C": "$2^{40}$ KiB",
+      "D": "$2^{20}$ KiB"
+    },
+    "answer": "D",
+    "distractor": "A: Beim Dividieren werden die Exponenten subtrahiert ($30 - 10$), nicht die Exponenten selbst geteilt. B: Die Exponenten werden nicht multipliziert. C: Addiert würde nur beim Multiplizieren.",
+    "id": "pot_s_14"
+  },
+  {
+    "competency": "Wurzelterme über rationale Exponenten zusammenfassen",
+    "competency_class": 10,
+    "unit": 1,
+    "afb": "III",
+    "difficulty": "schwer",
+    "question": "Vereinfache für $a > 0$: $\\sqrt{a} \\cdot \\sqrt[4]{a}$",
+    "figure": null,
+    "options": {
+      "A": "$a^{\\frac{3}{4}}$",
+      "B": "$a^{\\frac{1}{8}}$",
+      "C": "$a^{\\frac{2}{3}}$",
+      "D": "$a^{\\frac{1}{6}}$"
+    },
+    "answer": "A",
+    "distractor": "B: Die Exponenten $\\frac{1}{2}$ und $\\frac{1}{4}$ werden addiert, nicht multipliziert. C: $\\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4}$, nicht $\\frac{2}{3}$. D: Zähler und Nenner dürfen nicht getrennt addiert werden.",
+    "id": "pot_s_15"
+  }
+]

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Tool-Konfiguration
+.claude/
+
+# Nur lokal: Generatoren, Helfer und Vorschau-Dateien
+# (teils mit absoluten Pfaden zu lokalen Ordnern)
+generate_pool.py
+generate_hmf_sheets.py
+figures_svg.py
+latex2omml.py
+make_preview.py
+inject_3d_figures.py
+check_answers.py
+check_json.py
+check_units.py
+fix_euro.py
+fix_sin_graph.py
+fix_units.py
+reset_pool.py
+shuffle_answers.py
+example_question.html
+figures_preview.html
+preview_3d.html
+preview_sin.html
